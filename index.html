@@ -17,6 +17,9 @@ button{font-family:inherit}
 .sw::-webkit-scrollbar{display:none}
 .sw a,.sw svg{-webkit-user-drag:none}
 .sw>*{scroll-snap-align:start}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips>*{flex:none;white-space:nowrap}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);width:min(88vw,420px);box-sizing:border-box;background:#111;color:#fff;padding:14px 16px;font-size:15px;line-height:1.4;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -83,23 +86,30 @@ button{font-family:inherit}
 <a href="Upozorneni-mobil.dc.html" style="flex: none; white-space: nowrap; font-size: 14px; font-weight: 600; text-decoration: underline">Všechna upozornění</a>
 </div>
 <div class="sw" onPointerDown="{{ dragDown }}" onPointerMove="{{ dragMove }}" onPointerUp="{{ dragUp }}" onPointerLeave="{{ dragUp }}" onClickCapture="{{ dragClick }}">
-<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">21. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku</span><span style="font-size: 16px; color: #333; line-height: 1.45">E-mail slibuje vstupenky zdarma za „spolupráci s Českou spořitelnou“. Odkaz vede na falešný web, který chce údaje z vaší karty.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; text-decoration: underline">Jak podvod poznat →</span></a>
-<a href="#" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">16. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Pozor na falešné e-maily: podvodníci slibují vrácení peněz</span><span style="font-size: 16px; color: #333; line-height: 1.45">Zpráva tvrdí, že vám banka vrací přeplatek. Stačí prý kliknout a potvrdit platbu, ve skutečnosti ale peníze odešlou z vašeho účtu.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; text-decoration: underline">Jak podvod poznat →</span></a>
-<a href="#" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">8. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Podvodníci zneužívají jméno Finančního analytického úřadu</span><span style="font-size: 16px; color: #333; line-height: 1.45">Volající se vydává za úředníka FAÚ a straší vás zablokováním účtu. Chce, abyste peníze „pro jistotu“ převedli jinam.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; text-decoration: underline">Jak podvod poznat →</span></a>
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">21. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">E-mail slibuje vstupenky zdarma za „spolupráci s Českou spořitelnou“. Odkaz vede na falešný web, který chce údaje z vaší karty.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">16. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Pozor na falešné e-maily: podvodníci slibují vrácení peněz</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">Zpráva tvrdí, že vám banka vrací přeplatek. Stačí prý kliknout a potvrdit platbu, ve skutečnosti ale peníze odešlou z vašeho účtu.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">8. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Podvodníci zneužívají jméno Finančního analytického úřadu</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">Volající se vydává za úředníka FAÚ a straší vás zablokováním účtu. Chce, abyste peníze „pro jistotu“ převedli jinam.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
 </div>
 </section>
 
 
 <section style="margin: 0 16px; background: #E8E8E8; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3">Poznejte typické druhy podvodů a jak se proti nim bránit</h2>
-<span style="margin-top: 4px; font-size: 14px; color: #555">Nejčastější podvody</span>
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3">Poznejte typické podvody a jak se proti nim bránit</h2>
 <div style="display: flex; flex-direction: column">
-<a href="Detail-vishing-mobil.dc.html" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; border-bottom: 1px solid #8A8A8A; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; color: #555">Vishing</span>Volá vám někdo z banky nebo policie</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
-<a href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; border-bottom: 1px solid #8A8A8A; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; color: #555">Phishing</span>Přišla vám SMS nebo e-mail s odkazem</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
-<a href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; color: #555">Investiční podvod</span>Někdo vám slibuje rychlé zbohatnutí</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="Detail-vishing-mobil.dc.html" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; border-bottom: 1px solid #8A8A8A; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span>Telefonát z banky nebo policie</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; border-bottom: 1px solid #8A8A8A; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span>SMS nebo e-mail s odkazem</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; font-size: 16px; font-weight: 600; line-height: 1.35; text-decoration: none"><span>Příslib rychlého zbohatnutí</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
 </div>
 <a href="Podvody-mobil-final.dc.html" style="margin-top: 10px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #111; color: #ffffff; font-size: 15px; font-weight: 600; text-decoration: none">Všechny podvody</a>
 <a href="#" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border: 1px solid #111; font-size: 15px; font-weight: 600; text-decoration: none">Podvody na firmy</a>
+</section>
+
+
+<section style="margin: 0 16px; background: #E8E8E8; padding: 24px 20px 0; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
+<h2 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25">Bankéř České spořitelny<br>se ověřit nechá.<br>Podvodník ne.</h2>
+<p style="margin: 0; font-size: 16px; color: #333; line-height: 1.45">Volá vám někdo z banky? Požádejte ho o ověření v Georgi.</p>
+<a href="JakSeChranit-mobil-final.dc.html#overeni" style="margin-top: 4px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #111; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none">Ověřit volajícího v Georgi</a>
+<div aria-hidden="true" style="align-self: center; width: 210px; height: 230px; overflow: hidden; background: #111; border-radius: 24px 24px 0 0; padding: 10px 10px 0; box-sizing: border-box"><div style="height: 100%; background: #ffffff; border-radius: 16px 16px 0 0; padding: 14px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700">George<span style="width: 22px; height: 22px; border-radius: 50%; background: #C4C4C4"></span></span><span style="font-size: 14px; font-weight: 700; line-height: 1.2">Jednorázové ověření klienta</span><span style="display: flex; align-items: center; gap: 8px; padding: 8px; background: #E8E8E8; border-radius: 8px; font-size: 12px; line-height: 1.3"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #8A8A8A"></span><span><strong>Jan Novák</strong><br>bankéř České spořitelny</span></span><span style="border: 2px solid #111; border-radius: 10px; padding: 8px; font-size: 12px">Přečte vám kód: <strong>6456</strong></span><span style="height: 6px; background: #C4C4C4"></span><span style="height: 6px; width: 60%; background: #C4C4C4"></span></div></div>
 </section>
 
 
@@ -133,14 +143,6 @@ button{font-family:inherit}
 <p style="margin: 0; font-size: 16px; color: #E6E6E6; line-height: 1.45">O podvodech se mluví těžko. Kdo o nich mluví, chrání ostatní. Řekněte to rodičům, kamarádům, kolegům.</p>
 <a href="#" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border: 1px solid #ffffff; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none">Jak o tom mluvit s blízkými</a>
 </div>
-</section>
-
-
-<section style="margin: 0 16px; background: #E8E8E8; padding: 24px 20px 0; display: flex; flex-direction: column; gap: 12px; overflow: hidden">
-<h2 style="margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25">Bankéř České spořitelny se ověřit nechá. Podvodník ne.</h2>
-<p style="margin: 0; font-size: 16px; color: #333; line-height: 1.45">Volá vám někdo z banky? Požádejte ho o ověření v Georgi. Skutečný bankéř vám v aplikaci pošle kód a vy hned víte, že mluvíte s námi.</p>
-<a href="JakSeChranit-mobil-final.dc.html#overeni" style="margin-top: 4px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #111; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none">Ověřit volajícího v Georgi</a>
-<div aria-hidden="true" style="align-self: center; width: 210px; height: 230px; overflow: hidden; background: #111; border-radius: 24px 24px 0 0; padding: 10px 10px 0; box-sizing: border-box"><div style="height: 100%; background: #ffffff; border-radius: 16px 16px 0 0; padding: 14px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700">George<span style="width: 22px; height: 22px; border-radius: 50%; background: #C4C4C4"></span></span><span style="font-size: 14px; font-weight: 700; line-height: 1.2">Jednorázové ověření klienta</span><span style="display: flex; align-items: center; gap: 8px; padding: 8px; background: #E8E8E8; border-radius: 8px; font-size: 12px; line-height: 1.3"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #8A8A8A"></span><span><strong>Jan Novák</strong><br>bankéř České spořitelny</span></span><span style="border: 2px solid #111; border-radius: 10px; padding: 8px; font-size: 12px">Přečte vám kód: <strong>6456</strong></span><span style="height: 6px; background: #C4C4C4"></span><span style="height: 6px; width: 60%; background: #C4C4C4"></span></div></div>
 </section>
 
 
@@ -275,36 +277,26 @@ button{font-family:inherit}
 <section style="background: #464646; color: #ffffff; padding: 28px 0 32px; display: flex; flex-direction: column; gap: 16px">
 <div style="padding: 0 20px; display: flex; flex-direction: column; gap: 14px">
 <div style="height: 120px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="M21 15l-5-5L5 21"></path></svg></div>
-<h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Jak podvody poznat a co dělat</h1>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Podívejte se, jak podvodníci útočí, a poznáte je dřív, než bude pozdě.</p>
+<h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Podvody: poznejte je dřív, než bude pozdě</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Podívejte se, jak podvodníci útočí, podle čeho je poznáte a co dělat, když se něco stane.</p>
 <a href="PrvniPomoc-mobil-final.dc.html" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #ffffff; color: #111; font-size: 16px; font-weight: 600; text-decoration: none">Potřebuji pomoc</a>
+<a href="#hrozby" style="display: flex; align-items: center; justify-content: center; min-height: 48px; border: 1px solid #ffffff; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: none">Aktuální hrozby</a>
 </div>
 </section>
 <nav aria-label="Drobečková navigace" style="padding: 14px 16px; font-size: 15px; color: #555; line-height: 1.6; border-bottom: 1px solid #E8E8E8"><a href="Hub-mobil-v2.dc.html" style="font-weight: 600">Bezpečnost</a> / Podvody</nav>
 </div>
 
 
-<section id="hrozby" style="display: flex; flex-direction: column; gap: 12px">
-<div style="padding: 0 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
-<h2 style="margin: 0; font-size: 22px; font-weight: 600; white-space: nowrap"><span style="color: #D6453D">●</span> Aktuální hrozby</h2>
-<a href="Upozorneni-mobil.dc.html" style="flex: none; white-space: nowrap; font-size: 14px; font-weight: 600; text-decoration: underline">Všechna upozornění</a>
-</div>
-<p style="margin: -6px 0 0; padding: 0 16px; font-size: 14px; color: #555">Aktualizováno 21. 12. 2026</p>
-<div class="sw" onPointerDown="{{ dragDown }}" onPointerMove="{{ dragMove }}" onPointerUp="{{ dragUp }}" onPointerLeave="{{ dragUp }}" onClickCapture="{{ dragClick }}">
-<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(72vw, 320px); min-height: 160px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">21. 12. 2026</span><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku</span></a>
-<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(72vw, 320px); min-height: 160px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">16. 12. 2026</span><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Pozor na falešné e-maily: podvodníci slibují vrácení peněz</span></a>
-<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(72vw, 320px); min-height: 160px; box-sizing: border-box; background: #E8E8E8; color: #111; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; border: 1px solid #111; background: #ffffff; font-size: 13px; font-weight: 600">8. 12. 2026</span><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Podvodníci zneužívají jméno Finančního analytického úřadu</span></a>
-</div>
-</section>
-
-
 <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.2">S jakými podvody se můžete setkat</h2>
-<div role="group" aria-label="Filtr podvodů" style="display: flex; flex-wrap: wrap; gap: 8px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; color: #555">Zobrazit:</span>
+<div role="group" aria-label="Filtr podvodů" class="chips">
 <sc-for list="{{ chips }}" as="c" hint-placeholder-count="5">
 <sc-if value="{{ c.on }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ c.pick }}" aria-pressed="true" style="min-height: 40px; padding: 8px 14px; border: 1px solid #111; background: #111; color: #ffffff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ c.label }}</button></sc-if>
 <sc-if value="{{ c.off }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ c.pick }}" aria-pressed="false" style="min-height: 40px; padding: 8px 14px; border: 1px solid #111; background: #ffffff; color: #111; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ c.label }}</button></sc-if>
 </sc-for>
+</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <sc-for list="{{ cards }}" as="k" hint-placeholder-count="13">
@@ -315,6 +307,7 @@ button{font-family:inherit}
 </a>
 </sc-for>
 </div>
+<sc-if value="{{ hasMore }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ more }}" style="min-height: 48px; border: 1px solid #111; background: #ffffff; font-family: inherit; font-size: 16px; font-weight: 600; color: #111; cursor: pointer">{{ moreLabel }}</button></sc-if>
 <p style="margin: 4px 0 0; font-size: 16px; line-height: 1.5">Podnikáte? <a href="#" style="font-weight: 600">Podvody, které míří na firmy →</a></p>
 </section>
 
@@ -350,6 +343,19 @@ button{font-family:inherit}
 </section>
 
 
+<section id="hrozby" style="display: flex; flex-direction: column; gap: 12px">
+<div style="padding: 0 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; white-space: nowrap"><span style="color: #D6453D">●</span> Aktuální hrozby</h2>
+<a href="Upozorneni-mobil.dc.html" style="flex: none; white-space: nowrap; font-size: 14px; font-weight: 600; text-decoration: underline">Všechna upozornění</a>
+</div>
+<div class="sw" onPointerDown="{{ dragDown }}" onPointerMove="{{ dragMove }}" onPointerUp="{{ dragUp }}" onPointerLeave="{{ dragUp }}" onClickCapture="{{ dragClick }}">
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">21. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">E-mail slibuje vstupenky zdarma za „spolupráci s Českou spořitelnou“. Odkaz vede na falešný web, který chce údaje z vaší karty.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">16. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Pozor na falešné e-maily: podvodníci slibují vrácení peněz</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">Zpráva tvrdí, že vám banka vrací přeplatek. Stačí prý kliknout a potvrdit platbu, ve skutečnosti ale peníze odešlou z vašeho účtu.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
+<a href="Detail-upozorneni-mobil.dc.html" style="flex: none; width: min(80vw, 340px); min-height: 320px; box-sizing: border-box; background: #464646; color: #ffffff; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-decoration: none"><span style="align-self: flex-start; padding: 3px 8px; background: #ffffff; color: #111; font-size: 13px; font-weight: 600">8. 12. 2026</span><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Podvodníci zneužívají jméno Finančního analytického úřadu</span><span style="font-size: 16px; color: #E6E6E6; line-height: 1.45">Volající se vydává za úředníka FAÚ a straší vás zablokováním účtu. Chce, abyste peníze „pro jistotu“ převedli jinam.</span><span style="margin-top: auto; padding-top: 8px; font-size: 16px; font-weight: 600; color: #ffffff; text-decoration: underline">Jak podvod poznat →</span></a>
+</div>
+</section>
+
+
 <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0 0 4px; font-size: 28px; font-weight: 600">Buďte o krok napřed</h2>
 <a href="#" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
@@ -361,7 +367,7 @@ button{font-family:inherit}
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
 </a>
 <a href="JakSeChranit-mobil-final.dc.html" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Chraňte se dřív, než se něco stane</span><span style="font-size: 15px; color: #333; line-height: 1.45">Jak si v Georgi ověřit volajícího, nastavit kartu a pohlídat základy.</span></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Jak se chránit: zavřete dveře podvodníkům</span><span style="font-size: 15px; color: #333; line-height: 1.45">Jak si v Georgi ověřit volajícího, nastavit kartu a pohlídat základy.</span></span>
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
 </a>
 </section>
@@ -380,6 +386,7 @@ button{font-family:inherit}
 
 <div style="display: flex; flex-direction: column">
 <section style="background: #464646; color: #ffffff; padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="height: 120px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="M21 15l-5-5L5 21"></path></svg></div>
 <h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Vishing: Volá vám někdo z banky nebo policie</h1>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Podvodníci se vydávají za bankéře nebo policisty a tlačí vás, abyste rychle převedli peníze nebo řekli kód. Tomuhle podvodu se říká vishing.</p>
 </section>
@@ -387,10 +394,7 @@ button{font-family:inherit}
 </div>
 
 
-<div style="margin-top: -16px; padding: 0 16px; display: flex; flex-direction: column; gap: 8px">
-<a href="Podvody-mobil-final.dc.html" style="align-self: flex-start; font-size: 16px; font-weight: 600">← Všechny podvody</a>
-<span style="font-size: 14px; color: #555">Poslední aktualizace: 30. 11. 2026</span>
-</div>
+<p style="margin: -16px 0 0; padding: 0 16px; font-size: 14px; color: #555">Aktualizováno 30. 11. 2026</p>
 
 
 <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 16px">
@@ -492,10 +496,9 @@ button{font-family:inherit}
 
 
 <div style="margin-top: -16px; padding: 0 16px; display: flex; flex-direction: column; gap: 20px">
-<a href="Podvody-mobil-final.dc.html" style="align-self: flex-start; font-size: 16px; font-weight: 600">← Všechny podvody</a>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 14px; color: #555">Zobrazit:</span>
-<div role="group" aria-label="Filtr upozornění" style="display: flex; flex-wrap: wrap; gap: 8px">
+<div role="group" aria-label="Filtr upozornění" class="chips">
 <sc-for list="{{ chips }}" as="c" hint-placeholder-count="3">
 <sc-if value="{{ c.on }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ c.pick }}" aria-pressed="true" style="min-height: 40px; padding: 8px 14px; border: 1px solid #111; background: #111; color: #ffffff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ c.label }}</button></sc-if>
 <sc-if value="{{ c.off }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ c.pick }}" aria-pressed="false" style="min-height: 40px; padding: 8px 14px; border: 1px solid #111; background: #ffffff; color: #111; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">{{ c.label }}</button></sc-if>
@@ -552,7 +555,7 @@ button{font-family:inherit}
 
 <div style="display: flex; flex-direction: column">
 <section style="background: #464646; color: #ffffff; padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: 14px; color: #CFCFCF">21. 12. 2026</span>
+<div style="height: 120px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="M21 15l-5-5L5 21"></path></svg></div>
 <h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku</h1>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Podvodníci rozesílají e-maily jménem České spořitelny a slibují vstupenky na hokej zdarma. Ve skutečnosti chtějí vaše přihlašovací údaje do bankovnictví.</p>
 <a href="PrvniPomoc-mobil-final.dc.html" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #ffffff; color: #111; font-size: 16px; font-weight: 600; text-decoration: none">Potřebuji pomoc</a>
@@ -561,9 +564,7 @@ button{font-family:inherit}
 </div>
 
 
-<div style="margin-top: -16px; padding: 0 16px">
-<a href="Upozorneni-mobil.dc.html" style="font-size: 16px; font-weight: 600">← Všechna upozornění</a>
-</div>
+<p style="margin: -16px 0 0; padding: 0 16px; font-size: 14px; color: #555">Aktualizováno 21. 12. 2026</p>
 
 
 <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 16px">
@@ -654,7 +655,7 @@ button{font-family:inherit}
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
 </a>
 <a href="JakSeChranit-mobil-final.dc.html" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Chraňte se dřív, než se něco stane</span><span style="font-size: 15px; color: #333; line-height: 1.45">Jak si v Georgi ověřit volajícího, nastavit kartu a pohlídat základy.</span></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 20px; font-weight: 600; line-height: 1.3">Jak se chránit: zavřete dveře podvodníkům</span><span style="font-size: 15px; color: #333; line-height: 1.45">Jak si v Georgi ověřit volajícího, nastavit kartu a pohlídat základy.</span></span>
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
 </a>
 <a href="Podvody-mobil-final.dc.html" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
@@ -678,32 +679,31 @@ button{font-family:inherit}
 <div style="display: flex; flex-direction: column">
 <section style="background: #464646; color: #ffffff; padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 14px">
 <div style="height: 120px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="M21 15l-5-5L5 21"></path></svg></div>
-<h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Chraňte se dřív, než se něco stane</h1>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Pár jednoduchých kroků vás ochrání v Georgi, s kartou i na telefonu. Na zbytek dáváme pozor my.</p>
+<h1 style="margin: 0; font-size: 32px; font-weight: 600; line-height: 1.2">Jak se chránit: zavřete dveře podvodníkům</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E6E6E6">Zkontrolujte si nastavení v Georgi, na kartě i v telefonu a naučte se ověřit, že vám opravdu voláme my.</p>
 <a href="PrvniPomoc-mobil-final.dc.html" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; min-height: 48px; background: #ffffff; color: #111; font-size: 16px; font-weight: 600; text-decoration: none">Potřebuji pomoc</a>
 </section>
 <nav aria-label="Drobečková navigace" style="padding: 14px 16px; font-size: 15px; color: #555; line-height: 1.6; border-bottom: 1px solid #E8E8E8"><a href="Hub-mobil-v2.dc.html" style="font-weight: 600">Bezpečnost</a> / Jak se chránit</nav>
 </div>
 
 
-<section style="padding: 0 16px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0 0 4px; font-size: 28px; font-weight: 600; line-height: 1.2">Bezpečně v Georgi, s kartou i na telefonu</h2>
-<a href="Hub-mobil-v2.dc.html" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600; line-height: 1.35">3 pravidla pro vaši bezpečnost</span><span style="font-size: 15px; color: #555; line-height: 1.4">Pravidla bezpečnosti</span></span>
-<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-</a>
-<a href="#" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Chraňte telefon i počítač: hesla, aktualizace a podezřelé zprávy</span><span style="font-size: 15px; color: #555; line-height: 1.4">Bezpečnostní desatero</span></span>
-<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-</a>
-<a href="#" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Jak platit kartou bezpečně v obchodě i na internetu a co dělat při ztrátě</span><span style="font-size: 15px; color: #555; line-height: 1.4">Desatero pro platební kartu</span></span>
-<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-</a>
-<a href="#" style="background: #E8E8E8; padding: 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 18px; font-weight: 600; line-height: 1.35">Nastavte si George: PIN, otisk prstu a co když ztratíte telefon</span><span style="font-size: 15px; color: #555; line-height: 1.4">Desatero pro George</span></span>
-<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-</a>
+<section id="overeni" style="padding: 0 16px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.2">Kontaktujeme vás opravdu my?</h2>
+<div style="background: #E8E8E8; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3">Ověřte si nás v Georgi</h3>
+<p style="margin: 0; font-size: 15px; color: #333; line-height: 1.5">Když voláme my, George vám to sám oznámí. Oznámení nepřišlo? Ověřte si nás takhle:</p>
+<div style="display: flex; justify-content: center; border-bottom: 1px solid #C4C4C4"><div aria-hidden="true" style="align-self: center; width: 210px; height: 230px; overflow: hidden; background: #111; border-radius: 24px 24px 0 0; padding: 10px 10px 0; box-sizing: border-box"><div style="height: 100%; background: #ffffff; border-radius: 16px 16px 0 0; padding: 14px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><span style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700">George<span style="width: 22px; height: 22px; border-radius: 50%; background: #C4C4C4"></span></span><span style="font-size: 14px; font-weight: 700; line-height: 1.2">Jednorázové ověření klienta</span><span style="display: flex; align-items: center; gap: 8px; padding: 8px; background: #E8E8E8; border-radius: 8px; font-size: 12px; line-height: 1.3"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #8A8A8A"></span><span><strong>Jan Novák</strong><br>bankéř České spořitelny</span></span><span style="border: 2px solid #111; border-radius: 10px; padding: 8px; font-size: 12px">Přečte vám kód: <strong>6456</strong></span><span style="height: 6px; background: #C4C4C4"></span><span style="height: 6px; width: 60%; background: #C4C4C4"></span></div></div></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Požádejte o ověření</span><span style="font-size: 15px; color: #333; line-height: 1.45">Řekněte volajícímu: „Pošlete mi ověření do George.“</span></span></li>
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Otevřete George</span><span style="font-size: 15px; color: #333; line-height: 1.45">Objeví se „Jednorázové ověření klienta“ se 4místným kódem.</span></span></li>
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Kód přečte bankéř, ne vy</span><span style="font-size: 15px; color: #333; line-height: 1.45">Ať vám ho volající přečte. Vy ho nikomu neříkejte.</span></span></li>
+<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Kód sedí? Potvrďte</span><span style="font-size: 15px; color: #333; line-height: 1.45">Nesedí, nebo se volající vymlouvá, proč to nejde? Zavěste a volejte <a href="tel:+420277207207" style="font-weight: 600; white-space: nowrap">+420 277 207 207</a>.</span></span></li>
+</ol>
+<div style="margin-top: 4px; padding-top: 16px; border-top: 1px solid #C4C4C4; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; display: flex; gap: 12px; font-size: 15px; color: #333; line-height: 1.5"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="#111"><path d="M12 2L1 21h22L12 2zm0 6l1 7h-2l1-7zm0 9.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z" fill-rule="evenodd"></path></svg><span><strong>Pozor:</strong> samotné číslo ani adresa nestačí, podvodníci je umí napodobit. Ověření v Georgi je jistota.</span></p>
+<a href="#" style="align-self: flex-start; margin-left: 32px; font-size: 15px; font-weight: 600">Z jakých čísel a adres vás kontaktujeme →</a>
+</div>
+</div>
 </section>
 
 
@@ -747,22 +747,12 @@ button{font-family:inherit}
 
 
 <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.2">Kontaktujeme vás opravdu my?</h2>
-<div id="overeni" style="background: #E8E8E8; padding: 20px; display: flex; flex-direction: column; gap: 14px">
-<a href="#" style="background: #ffffff; padding: 18px 20px; display: flex; align-items: center; gap: 16px; text-decoration: none">
-<span style="flex: 1; font-size: 18px; font-weight: 600; line-height: 1.35">Z jakých čísel a adres vás můžeme kontaktovat</span>
-<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
-</a>
-<p style="margin: 0; display: flex; gap: 12px; font-size: 15px; color: #333; line-height: 1.5"><svg aria-hidden="true" style="flex: none; margin-top: 2px" width="20" height="20" viewBox="0 0 24 24" fill="#111"><path d="M12 2L1 21h22L12 2zm0 6l1 7h-2l1-7zm0 9.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z" fill-rule="evenodd"></path></svg><span><strong>Pozor:</strong> číslo ani adresa nestačí, podvodníci je umí napodobit. Proto si nás ověřte v Georgi:</span></p>
-<h3 style="margin: 8px 0 0; padding-top: 16px; border-top: 1px solid #C4C4C4; font-size: 22px; font-weight: 600; line-height: 1.3">Ověřte si nás v Georgi</h3>
-<p style="margin: 0; font-size: 15px; color: #333; line-height: 1.5">Když voláme my, George vám to sám oznámí. Oznámení nepřišlo? Ověřte si nás takhle:</p>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
-<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Požádejte o ověření</span><span style="font-size: 15px; color: #333; line-height: 1.45">Řekněte volajícímu: „Pošlete mi ověření do George.“</span></span></li>
-<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Otevřete George</span><span style="font-size: 15px; color: #333; line-height: 1.45">Objeví se „Jednorázové ověření klienta“ se 4místným kódem.</span></span></li>
-<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Kód přečte bankéř, ne vy</span><span style="font-size: 15px; color: #333; line-height: 1.45">Ať vám ho volající přečte. Vy ho nikomu neříkejte.</span></span></li>
-<li style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #111; color: #ffffff; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Kód sedí? Potvrďte</span><span style="font-size: 15px; color: #333; line-height: 1.45">Nesedí, nebo se volající vymlouvá, proč to nejde? Zavěste a volejte <a href="tel:+420277207207" style="font-weight: 600; white-space: nowrap">+420 277 207 207</a>.</span></span></li>
-</ol>
-<div style="align-self: center; width: 180px; background: #111; border-radius: 22px; padding: 9px; box-sizing: border-box"><div style="background: #ffffff; border-radius: 14px; height: 300px; padding: 16px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; font-weight: 700; line-height: 1.2">Jednorázové ověření klienta</span><span style="height: 6px; background: #C4C4C4"></span><span style="height: 6px; width: 70%; background: #C4C4C4"></span><span style="margin-top: 8px; border: 2px solid #111; border-radius: 10px; padding: 8px; font-size: 12px">Přečte vám kód: <strong>6456</strong></span><span style="height: 6px; background: #C4C4C4"></span><span style="height: 6px; width: 60%; background: #C4C4C4"></span><span style="margin-top: auto; height: 30px; border-radius: 6px; background: #8A8A8A"></span></div></div>
+<h2 style="margin: 0; font-size: 28px; font-weight: 600; line-height: 1.2">Bezpečně v Georgi, s kartou i na telefonu</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+<a href="Hub-mobil-v2.dc.html" style="background: #E8E8E8; padding: 16px; min-height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; text-decoration: none"><span style="font-size: 13px; color: #555">Pravidla</span><span style="font-size: 18px; font-weight: 600; line-height: 1.3">3 pravidla<br>pro vaši bezpečnost</span><svg aria-hidden="true" style="margin-top: auto; align-self: flex-end" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#" style="background: #E8E8E8; padding: 16px; min-height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; text-decoration: none"><span style="font-size: 13px; color: #555">Desatero</span><span style="font-size: 18px; font-weight: 600; line-height: 1.3">Telefon a počítač</span><svg aria-hidden="true" style="margin-top: auto; align-self: flex-end" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#" style="background: #E8E8E8; padding: 16px; min-height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; text-decoration: none"><span style="font-size: 13px; color: #555">Desatero</span><span style="font-size: 18px; font-weight: 600; line-height: 1.3">Platební karta</span><svg aria-hidden="true" style="margin-top: auto; align-self: flex-end" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="#" style="background: #E8E8E8; padding: 16px; min-height: 150px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; text-decoration: none"><span style="font-size: 13px; color: #555">Desatero</span><span style="font-size: 18px; font-weight: 600; line-height: 1.3">Aplikace George</span><svg aria-hidden="true" style="margin-top: auto; align-self: flex-end" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
 </div>
 </section>
 
@@ -833,14 +823,14 @@ return Component;
 })();
 SCREENS["podvody"] = (function(){
 class Component extends DCLogic {
-constructor(props) { super(props); this.state = { cat: 'tel' }; }
+constructor(props) { super(props); this.state = { cat: 'all', shown: 4 }; }
 renderVals() {
 const cats = [
 { id: 'all', label: 'Vše' },
-{ id: 'tel', label: 'Telefon a zařízení' },
-{ id: 'msg', label: 'Zprávy a odkazy' },
-{ id: 'shop', label: 'Nákupy a prodej' },
-{ id: 'money', label: 'Peníze a vztahy' }
+{ id: 'tel', label: 'Telefon' },
+{ id: 'msg', label: 'Zprávy' },
+{ id: 'shop', label: 'Nákupy' },
+{ id: 'money', label: 'Peníze' }
 ];
 const all = [
 { tag: 'Vishing', cat: 'tel', title: 'Volá vám někdo z banky nebo policie', perex: 'Volající se vydává za banku nebo policii a tlačí vás k převodu.' },
@@ -858,9 +848,13 @@ const all = [
 { tag: 'Quishing', cat: 'msg', title: 'Platíte přes QR kód', perex: 'Falešný QR kód vás pošle na podvodnou platební stránku.' }
 ];
 const cur = this.state.cat;
+const list = all.filter((k) => cur === 'all' || k.cat === cur);
 return {
-chips: cats.map((c) => { const n = c.id === 'all' ? all.length : all.filter((k) => k.cat === c.id).length; return { label: c.label + ' (' + n + ')', on: cur === c.id, off: cur !== c.id, pick: () => this.setState({ cat: c.id }) }; }),
-cards: all.filter((k) => cur === 'all' || k.cat === cur).map((k) => ({ ...k, href: k.tag === 'Vishing' ? 'Detail-vishing-mobil.dc.html' : '#' })),
+chips: cats.map((c) => { const n = c.id === 'all' ? all.length : all.filter((k) => k.cat === c.id).length; return { label: c.label, on: cur === c.id, off: cur !== c.id, pick: () => this.setState({ cat: c.id, shown: 4 }) }; }),
+cards: list.slice(0, this.state.shown).map((k) => ({ ...k, href: 'Detail-vishing-mobil.dc.html' })),
+hasMore: list.length > this.state.shown,
+moreLabel: 'Zobrazit další (' + (list.length - this.state.shown) + ')',
+more: () => this.setState({ shown: this.state.shown + 4 }),
 dragDown: (e) => { if (e.pointerType !== 'mouse') return; const el = e.currentTarget; e.preventDefault(); this._d = { el: el, x: e.clientX, s: el.scrollLeft, moved: false }; el.style.scrollSnapType = 'none'; el.style.cursor = 'grabbing'; },
 dragMove: (e) => { const d = this._d; if (!d || d.el !== e.currentTarget) return; const dx = e.clientX - d.x; if (Math.abs(dx) > 4) d.moved = true; d.el.scrollLeft = d.s - dx; },
 dragUp: () => { const d = this._d; if (!d) return; const el = d.el; this._moved = d.moved; this._d = null; el.style.cursor = ''; const w = el.firstElementChild ? el.firstElementChild.getBoundingClientRect().width + 12 : 300; el.scrollTo({ left: Math.round(el.scrollLeft / w) * w, behavior: 'smooth' }); setTimeout(() => { el.style.scrollSnapType = ''; }, 350); },
@@ -888,9 +882,9 @@ return Component;
 })();
 SCREENS["upozorneni"] = (function(){
 class Component extends DCLogic {
-constructor(props) { super(props); this.state = { aud: 'all', shown: 3 }; }
+constructor(props) { super(props); this.state = { aud: '', shown: 3 }; }
 renderVals() {
-const auds = [{ id: 'all', label: 'Vše' }, { id: 'ind', label: 'Pro jednotlivce' }, { id: 'firm', label: 'Pro firmy a podnikatele' }];
+const auds = [{ id: 'ind', label: 'Pro jednotlivce' }, { id: 'firm', label: 'Pro firmy a podnikatele' }];
 const cur = [
 { d: '21. 12. 2026', t: 'Lístky na hokej zdarma? Podvodníci lákají na falešnou nabídku', firm: false },
 { d: '10. 12. 2026', t: 'Falešné faktury: podvodníci mění čísla účtů dodavatelů', firm: true },
@@ -906,11 +900,11 @@ const old = [
 { d: '30. 4. 2026', t: 'Falešná výzva k ověření firemního účtu', firm: true }
 ];
 const a = this.state.aud;
-const keep = (n) => a === 'all' || (a === 'firm' ? n.firm : !n.firm);
+const keep = (n) => !a || (a === 'firm' ? n.firm : !n.firm);
 const fmt = (n, i) => ({ t: n.t, meta: n.firm ? n.d + ' · Pro firmy' : n.d, href: n.t.indexOf('Lístky') === 0 ? 'Detail-upozorneni-mobil.dc.html' : '#' });
 const olderAll = old.filter(keep);
 return {
-chips: auds.map((x) => ({ label: x.label, on: a === x.id, off: a !== x.id, pick: () => this.setState({ aud: x.id, shown: 3 }) })),
+chips: auds.map((x) => ({ label: x.label, on: a === x.id, off: a !== x.id, pick: () => this.setState({ aud: a === x.id ? '' : x.id, shown: 3 }) })),
 current: cur.filter(keep).map(fmt),
 older: olderAll.slice(0, this.state.shown).map((n) => ({ t: n.t, meta: n.firm ? n.d + ' · Pro firmy' : n.d })),
 canMore: olderAll.length > this.state.shown,
