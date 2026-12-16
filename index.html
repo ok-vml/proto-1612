@@ -854,7 +854,7 @@ chips: cats.map((c) => { const n = c.id === 'all' ? all.length : all.filter((k) 
 cards: list.slice(0, this.state.shown).map((k) => ({ ...k, href: 'Detail-vishing-mobil.dc.html' })),
 hasMore: list.length > this.state.shown,
 moreLabel: 'Zobrazit další (' + (list.length - this.state.shown) + ')',
-more: () => this.setState({ shown: this.state.shown + 4 }),
+more: () => this.setState({ shown: list.length }),
 dragDown: (e) => { if (e.pointerType !== 'mouse') return; const el = e.currentTarget; e.preventDefault(); this._d = { el: el, x: e.clientX, s: el.scrollLeft, moved: false }; el.style.scrollSnapType = 'none'; el.style.cursor = 'grabbing'; },
 dragMove: (e) => { const d = this._d; if (!d || d.el !== e.currentTarget) return; const dx = e.clientX - d.x; if (Math.abs(dx) > 4) d.moved = true; d.el.scrollLeft = d.s - dx; },
 dragUp: () => { const d = this._d; if (!d) return; const el = d.el; this._moved = d.moved; this._d = null; el.style.cursor = ''; const w = el.firstElementChild ? el.firstElementChild.getBoundingClientRect().width + 12 : 300; el.scrollTo({ left: Math.round(el.scrollLeft / w) * w, behavior: 'smooth' }); setTimeout(() => { el.style.scrollSnapType = ''; }, 350); },
